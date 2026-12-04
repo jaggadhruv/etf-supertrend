@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "days_kept": 7,
   "signals": [
     {
@@ -66,29 +66,7 @@
       "left_pct": 5.4674,
       "late_rr": 1.3997,
       "market": "US",
-      "last_updated": "2026-12-03"
-    },
-    {
-      "key": "SCHD|Long|2026-11-27",
-      "first_seen": "2026-11-28",
-      "ticker": "SCHD",
-      "name": "Schwab US Dividend Equity ETF",
-      "side": "Long",
-      "flip_date": "2026-11-27",
-      "entry": 35.73,
-      "stop": 34.139,
-      "target": 38.9119,
-      "target_pct": 8.9055,
-      "score": 47.1824,
-      "grade": "C",
-      "status": "Active",
-      "verdict": "Can still enter",
-      "r_now": -0.088,
-      "pct_now": -0.3918,
-      "left_pct": 9.3339,
-      "late_rr": 2.2895,
-      "market": "US",
-      "last_updated": "2026-12-03"
+      "last_updated": "2026-12-04"
     }
   ]
 }
