@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "days_kept": 7,
   "signals": [
     {
@@ -57,16 +57,16 @@
       "stop": 491.7408,
       "target": 539.7085,
       "target_pct": 6.2983,
-      "score": 33.251,
+      "score": 29.251,
       "grade": "D",
       "status": "Active",
       "verdict": "Can still enter",
-      "r_now": -0.0106,
-      "pct_now": -0.0335,
-      "left_pct": 6.3339,
-      "late_rr": 2.0322,
+      "r_now": -0.207,
+      "pct_now": -0.6519,
+      "left_pct": 6.9959,
+      "late_rr": 2.7832,
       "market": "US",
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-08"
     }
   ]
 }
